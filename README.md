@@ -83,3 +83,7 @@ Notes:
 - Use Postman or similar to exercise endpoints. Authenticate via `POST /api/users/login` and send the returned cookie.
 
 # Pinvent
+
+Thank you for checking out Pinvent! Contributions, suggestions, and feedback are always welcome.
+
+**Developed as part of the Pinvent Inventory Management Application.**
