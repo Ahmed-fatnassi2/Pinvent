@@ -82,7 +82,4 @@ Notes:
 
 - Use Postman or similar to exercise endpoints. Authenticate via `POST /api/users/login` and send the returned cookie.
 
-## Contact / Next Steps
-
-- If you want, I can: add a `.env.example`, add Cloudinary initialization in `server.js`, or generate API documentation (OpenAPI). Tell me which to do next.
 # Pinvent
